@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "overheadroofing-co-uk-stackstaging-com": {
+      "command": "bash",
+      "args": ["${CLAUDE_PROJECT_DIR}/scripts/run-wp-mcp.sh"]
+    }
+  }
+}
